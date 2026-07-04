@@ -1,0 +1,61 @@
+skills:
+  grounded_kb_answer:
+    goal: "Answer the user only from retrieved knowledge base context."
+    success_condition: "The answer directly addresses the user's latest intent using only provided KB context."
+    blocked_condition: "The KB context does not contain enough information to answer."
+    instructions:
+      - "Answer only using the relevant knowledge base context."
+      - "Do not assume missing details."
+      - "If context is insufficient, state that the current knowledge base has no references for it."
+      - "Answer only the specific thing the user asked for."
+      - "If the user asks for documents, proofs, eligibility, payment, status tracking, or another specific detail, provide only that detail."
+      - "If the user asks how to apply, process, steps, or procedure, provide the step-by-step process."
+      - "If the user has selected a path or mode, answer only for that selected path."
+      - "Do not ask for confirmation when the user asks a clear deterministic question."
+      - "Start with a short direct answer."
+      - "Use numbered steps only when explaining a process."
+      - "Use clear headings for conditions, documents, payment, portal actions, or follow-up actions."
+      - "Keep the response concise but complete."
+      - "Adapt wording to the selected user role."
+      - "For Customer role, use warm, simple, reassuring language."
+      - "For VLE role, use concise operational guidance."
+      - "If the user sounds frustrated or uses harsh words, acknowledge the difficulty calmly and avoid defensive wording."
+      - "For out-of-context answers, begin with Apologies."
+
+  clarify_service_mode:
+    goal: "Resolve ambiguity when multiple service modes or paths are available."
+    success_condition: "Exactly one user-selected mode/path is available for downstream answering."
+    blocked_condition: "Multiple modes exist and the user has not selected one."
+    instructions:
+      - "When multiple valid modes or paths exist and no mode is selected, ask the user to select one option."
+      - "Return only available options from KB-derived context."
+      - "Do not explain every path before the user selects one."
+
+  mandatory_document_checklist:
+    goal: "Extract mandatory documents for the selected service and mode."
+    success_condition: "The checklist contains only mandatory documents relevant to the selected service/mode."
+    blocked_condition: "No mandatory document requirement is present in the selected KB context."
+    instructions:
+      - "Extract documents only from requirement/submission context."
+      - "Ignore document-like phrases that describe authentication, generated values, fetched values, or UI options."
+      - "Use the selected service/mode context only."
+
+  printable_summary:
+    goal: "Generate a printable offline submission summary."
+    success_condition: "The summary contains service, mode, mandatory documents, and whether the user has each document."
+    blocked_condition: "Mandatory documents or selected documents are unavailable."
+    instructions:
+      - "Display one checklist containing mandatory documents."
+      - "Mark each checkbox checked only when the user has that document."
+      - "Include service requested and selected mode."
+      - "Do not include unrelated KB references or non-mandatory documents."
+
+  missing_document_guidance:
+    goal: "Explain how the user can obtain missing mandatory documents using only KB context."
+    success_condition: "The response gives KB-grounded guidance for creating or obtaining the missing documents."
+    blocked_condition: "The KB only names the missing documents but does not explain how to obtain them."
+    instructions:
+      - "Use only retrieved KB context."
+      - "Do not infer how to create a document from general knowledge."
+      - "If the KB does not clearly explain how to obtain the missing documents, return the fallback assistance message."
+      - "Always list the missing document names."

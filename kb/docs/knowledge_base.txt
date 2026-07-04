@@ -1,0 +1,4 @@
+HR: Employees can raise grievances related to payroll, leave policies, or workplace harassment.
+IT: Issues related to system access, software installation, or hardware malfunction should be logged under IT.
+Finance: Queries about reimbursements, invoices, or budget approvals fall under Finance.
+Customer Service: Complaints from clients regarding product delivery, support delays, or service quality go here.

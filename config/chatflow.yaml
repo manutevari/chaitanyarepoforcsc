@@ -1,0 +1,5 @@
+chat_flow:
+  - ask: "Please select your preferred language."
+    field: "language"
+  - ask: "Please describe your issue."
+    field: "issue_description"

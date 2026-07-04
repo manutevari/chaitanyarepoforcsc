@@ -1,0 +1,7 @@
+gradio
+sentence-transformers
+faiss-cpu
+sqlite-utils
+pyyaml
+openai
+google-generativeai

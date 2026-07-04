@@ -1,0 +1,104 @@
+PAN Card Services
+
+                                CSC E-Governance Services India Limited (CSC SPV) executed an Agreement with the
+                                UTIInfrastructure Technology & Services Limited (UTIITSL) in July, 2011 for providing
+                                the services ofreceiving Applications from the citizens through CSCs and submitting the
+                                same to UTIITSL for issuing PAN Card.
+                            
+
+                                Subsequently, in January, 2016, CSC SPV has also tied up with National Securities
+                                Depository Limited (NSDL) for the same service. However, Presently, NSDL service is not
+                                live on Digital Seva. As per the terms of Agreements, applications for fresh allotment of
+                                PAN can be made through Digital Seva Portal. Once the application and payment are
+                                accepted at the CSC, the CSC is required to send the supporting documents through
+                                courier/post to NSDL/UTITSL. Only after the receipt of the documents, PAN application
+                                would be processed by NSDL/UTITSL.
+                            <div class="single-post-inner-content">
+                            
+                            <p><strong>Step 1:</strong> Login to Digital Seva Portal</p><p><strong>Step 2:</strong> Search PAN Card services</p>
+                            <p><strong>Step 3: </strong>Click on Pan Card E-KYC Services</p>
+                            <p><strong>Step 4:</strong> A dashboard of UTIITSL PAN Online Services will open and click on VLE Users option </p>
+                            <p><strong>Step 5:</strong> Digital mode for filling an application for Form 49 A</p>
+                            <p><strong>Step 6:</strong> Under the Apply New PAN option click on Application for New PAN 49A</p>
+                            <p><strong>Step 7:</strong> Under the two available options select Digital Mode</p>
+                            <p><strong>Step 8:</strong> A reference number will appear on the screen </p>
+                            <p><strong>Step 9: </strong>Fill all required Personal Details</p>
+                            <p><strong>Step 10: </strong>After completion of form details, VLE will be directed to the payment gateway and enter password under the same.</p>
+                            <p><strong>Step 11: </strong>After that user will be redirected payment gateway and then enter 6 digit walled pin</p>
+                            <p><strong>Step 12: </strong>Window indicating successful payment transition will appear</p>
+                            <p><strong>Step 13: </strong>Select documents that will be uploaded as Identity Proof, Address proof, and DOB/DOI Proof</p>
+                            <p><strong>Step 14: </strong>Aadhaar authentication will be completed</p>
+                            <p><strong>Step 15: </strong>Fill Contact &amp; Parent Details </p>
+                            <p><strong>Step 16: </strong>Aadhaar based OTP will be generated for e-KYC </p>
+                            <p><strong>Step 17: </strong>Address details filled under given Aadhaar Card will be fetched for Address Details option </p>
+                            <p><strong>Step 18: </strong>AO Code details will be fetched </p>
+                            <p><strong>Step 19: </strong>Fill all required particulars under the Other Details option</p>
+                            <p><strong>Step 20: </strong>Under Documents Upload option, no document is needed to be uploaded. </p>
+                            <p><strong>Step 21: </strong>Aadhaar Card based e-authentication is done </p>
+                            <p><strong>Step 22: </strong>Aadhaar OTP will be generated </p>
+                            <p><strong>Step 23: </strong>Acknowledgment slip for Form 49A along with application number will be generated </p>
+Pan card through physical mode
+                            <p><strong>Step 1:</strong> VLE must login to Digital Seva Portalthrough their existing User Id and password</p>
+                            <p><strong>Step 2:</strong> Search PAN Card services</p>
+                            <p><strong>Step 3: </strong>Click on Pan Card Services</p>
+                            <p><strong>Step 4:</strong> A dashboard of UTIITSL PAN Online Services will open and click on VLE Users option </p>
+                            <p><strong>Step 5:</strong> Digital mode for filling an application for Form 49 A</p>
+                            <p><strong>Step 6:</strong> Under the Apply New PAN option click on Application for New PAN 49A</p>
+                            <p><strong>Step 7:</strong> Under the two available options select Physical Mode</p>
+                            <p><strong>Step 8:</strong> Before proceeding read all instructions carefully </p>
+                            <p><strong>Step 9: </strong>A reference number will appear on the screen </p>
+                            <p><strong>Step 10: </strong>Fill all required Personal Details.</p>
+                            <p><strong>Step 11: </strong>Select documents that will be uploaded as Identity Proof, Address proof, and DOB/DOI Proof</p>
+                            <p><strong>Step 12: </strong>After completion of form details, VLE will be directed to the payment gateway and enter password under the same.</p>
+                            <p><strong>Step 13: </strong>After that user will be redirected payment gateway and then enter 6 digit walled pin</p>
+                            <p><strong>Step 14: </strong>Window indicating successful payment transition will appear</p>
+                            <p><strong>Step 15: </strong>Aadhaar authentication will be completed </p>
+                            <p><strong>Step 16: </strong>Fill Contact &amp; Parent Details </p>
+                            <p><strong>Step 17: </strong>Fill details under Address Details option </p>
+                            <p><strong>Step 18: </strong>AO Code details will be fetched </p>
+                            <p><strong>Step 19: </strong>Fill all required particulars under the Other Details option</p>
+                            <p><strong>Step 20: </strong>Under Documents Upload option, click on Submit option as no document is needed to be uploaded </p>
+                            <p><strong>Step 21: </strong>Acknowledgment slip for Form 49A along with application number will be generated </p>
+                            <p><strong>Step 22: </strong>Duly signed hard copy of all the documents i.e. Form 49, address proof, photo ID etc must be submitted to UTIITSL Zonal office.</p>
+
+                            <h5>Under the portal, other PAN services can also be processed as follows:</h5>
+                            <p><strong> 1: </strong>For uploading any supporting documents with application form, click on Apply New PAN,and further click on Upload Documents </p>
+                            <p><strong> 2: </strong>For managing any changes or correction in existing PAN Card, click on Apply Change/Correction option</p>
+                            <p><strong> 3: </strong>Click on PAN Objection for objection clearance</p>
+                            <p><strong> 4: </strong>To track PAN application status, click on Track PAN option and track through Application Number</p>
+                            <p><strong> 5: </strong>To check dashboard of 49A and CSF click on Dashboard MIS</p>
+
+
+Electricity bill collection
+
+                                CSC e-Governance Services India Limited entered into agreement with the Electricity
+                                DistributionCorporations of various States/Union Territories for collection of
+                                electricity consumption billsthrough CSC Network. So far, system integration for payment
+                                of electricity bills on DigitalSeva Portal has been put in place in 15 States and 3
+                                Union Territories.
+                            
+<div class="single-post-inner-content">
+                            <p><strong>Step 1: </strong> The VLE has to login through CSC-ID and password on Digital Seva Portal</p>
+                            <p><strong>Step 2: </strong> Select Electricity option under the dashboard</p>
+                            <p><strong>Step 3: </strong> Click on <strong>Electricity Billers</strong> option</p>
+                            <p><strong>Step 4: </strong> Search <strong>State or Distribution Company </strong>(DISCOM) name. For example type Uttar Pradesh in search option</p>
+                            <p><strong>Step 5: </strong> Enter customer <strong>account number and mobile number</strong> to fetch customer’s electricity bill</p>
+                            <p><strong>Step 6: </strong> Enter <strong>VLE Wallet Pin </strong>and click on pay</p>
+                            <p><strong>Step 7: </strong> Bill <strong>Receipt </strong>will be generated.</p>
+
+                        </div>
+
+water bill payment
+Common Service Centre is engaged in delivering various services which are associated to the daily routine of citizens. One of them is water bill payment facility.
+Individuals can pay their water bill by visiting their nearest CSC centre and with the help of VLE it can be done instantly.
+
+<div class="single-post-inner-content">
+                            <p><strong>Step 1: </strong> Open Digital Seva Portal through an URL address <a href="https://digitalseva.csc.gov.in/" target="_blank"><strong>https://digitalseva.csc.gov.in/</strong></a></p>
+                            <p><strong>Step 2: </strong>Login into the system through respective User ID and password</p>
+                            <p><strong>Step 3: </strong>Click on <strong>Water </strong>section and under that select <strong>Water Bill Payment</strong></p>
+                            <p><strong>Step 4: </strong>Then further select <strong>Bill Payment Service (Uttrakhand Jal Sansthan) </strong></p>
+                            <p><strong>Step 5: </strong>Fill customer ID or registered mobile number the customer. System will fetch customer’s details; verify details before filling amount requested by the customer for payment</p>
+                            <p><strong>Step 6: </strong>Click on <strong>Pay Now </strong>option. VLE will be directed for payment services through CSC Wallet where VLE has to enter wallet password and then click on <strong>Validate</strong> option to complete payment process</p>
+                            <p><strong>Step 7: </strong>On successful completion of payment, Customer will receive message on their registered email id or registered mobile number</p>
+
+                        </div>

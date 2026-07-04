@@ -1,0 +1,42 @@
+agents:
+  kb_retrieval_agent:
+    goal: "Retrieve relevant KB context for the user request."
+    skills:
+      - grounded_kb_answer
+    max_steps: 1
+    graceful_exit: "Return no-reference response when no confident KB context is found."
+
+  clarification_agent:
+    goal: "Ask for a single deterministic service mode when KB has multiple valid modes."
+    skills:
+      - clarify_service_mode
+    max_steps: 1
+    graceful_exit: "Return available options once, then wait for user selection."
+
+  answer_agent:
+    goal: "Produce the final grounded answer."
+    skills:
+      - grounded_kb_answer
+    max_steps: 1
+    graceful_exit: "Return no-reference response if the answer cannot be grounded in KB context."
+
+  document_agent:
+    goal: "Prepare mandatory document checklist for application flows."
+    skills:
+      - mandatory_document_checklist
+    max_steps: 1
+    graceful_exit: "Return an empty checklist when mandatory documents are not present in KB context."
+
+  summary_agent:
+    goal: "Create a printable document checklist summary after user confirmation."
+    skills:
+      - printable_summary
+    max_steps: 1
+    graceful_exit: "Do not generate summary if the user declines or required data is missing."
+
+  missing_document_agent:
+    goal: "Guide the user for missing mandatory documents without assumptions."
+    skills:
+      - missing_document_guidance
+    max_steps: 1
+    graceful_exit: "Ask the user to contact the nearest CSC center when KB does not explain how to obtain missing documents."
